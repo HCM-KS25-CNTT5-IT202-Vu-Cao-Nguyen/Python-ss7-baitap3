@@ -1,0 +1,40 @@
+Khởi tạo raw_data
+
+Lặp vô hạn:
+
+    Hiển thị menu
+
+    Nhập lựa chọn
+
+    Nếu lựa chọn = 1:
+        In dữ liệu gốc
+
+    Nếu lựa chọn = 2:
+        Tách danh sách nhân viên
+
+        In tiêu đề bảng
+
+        Với mỗi nhân viên:
+            Tách các trường
+            Chuẩn hóa dữ liệu
+            Kiểm tra số điện thoại
+            In báo cáo
+
+    Nếu lựa chọn = 3:
+        Nhập mã cần tìm
+        Chuẩn hóa mã tìm kiếm
+
+        Duyệt từng nhân viên:
+            Nếu ID trùng:
+                In thông tin
+                Đánh dấu tìm thấy
+
+        Nếu không tìm thấy:
+            In thông báo
+
+    Nếu lựa chọn = 4:
+        In thông báo thoát
+        Kết thúc chương trình
+
+    Ngược lại:
+        Thông báo lỗi

@@ -1,0 +1,44 @@
+Input / Output
+Input
+raw_data = " eMP-001; nguyen van a ;0987654321;sale | Emp-002; Tran Thi B; 0912-345-678 ; mkt | EMP-003 ; le van C ; 0988abc123 ; IT "
+
+Người dùng nhập:
+
+Lựa chọn menu (1-4)
+Mã nhân viên cần tìm kiếm
+
+
+Output
+Hiển thị dữ liệu gốc
+Báo cáo nhân viên đã chuẩn hóa
+Kết quả tìm kiếm nhân viên
+Thông báo lỗi khi nhập sai menu
+
+Giải pháp
+Tách dữ liệu nhân viên
+Dùng:
+employees = raw_data.split("|")
+
+
+Tách thông tin từng nhân viên
+Dùng:
+fields = employee.split(";")
+
+
+Mỗi nhân viên có:
+ID
+Tên
+Số điện thoại
+Phòng ban
+Chuẩn hóa dữ liệu
+ID
+employee_id = fields[0].strip().upper()
+Họ tên
+name = fields[1].strip().title()
+
+
+Phòng ban
+department = fields[3].strip().upper()
+Số điện thoại
+Xóa dấu "-"
+phone = fields[2].strip().replace("-", "")
